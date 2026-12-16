@@ -17,5 +17,11 @@
         }
     })
 
+const btnTemaEscuro = ocument.querySelector(".btn-tema-escuro");
+btnTemaEscuro.addEventListener("click", mudaTema);
+
+fuction mudaTema () {
+    const corpoPagina = document.body;
+    if (corpoPagina.classlist.contains
 
 
